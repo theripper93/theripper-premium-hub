@@ -1,4 +1,7 @@
 ## Version 5.4.8
+- Forced header sizes in SQ Investigation, so zoom still works for systems that overrides them
+
+## Version 5.4.8
 - Forced headers to core size in SQ Investigation, so they can adapt to zoom if system style overrides them
 
 ## Version 5.4.7
