@@ -1,12 +1,14 @@
-## Version 5.0.2
-- Changed default behavior to only calculate cover on movement blocking surfaces
-- Added setting to change between `move`, `sight`, `both`
+## Version 5.2.0
+- fixed 3d canvas support
 
-## Version 5.0.0
-- Remastered graphics with Cover Badges and highlights on what is providing cover
-- New Feature: Cover Preview, hold V to check cover from different spots
-- New Feature: Tactical View, hold Alt to show reachable movement areas. Move to cursor with a single click.
-- System Integrations: systems that have native cover active effects should apply those, while others get a configurable active effect on each cover level
+## Version 5.1.1
+- Fixed menu scrolling
+
+## Version 5.1.0
+- Improved tactical view awareness of terrain and blocking tokens if supported by the game system
+
+## Version 5.0.1
+- fixed issues with area targeting
 
 ## Version 4.0.1
 - Fixed cover not calculating correctly with 3D Canvas

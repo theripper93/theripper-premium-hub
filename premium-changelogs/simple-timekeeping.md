@@ -7,6 +7,12 @@
 - Added ability to have a random moon cycle (like WH Morrslieb)
 - Added chat notifications on day of events
 
+## Version 3.0.2
+- improved moon api for use with 3d canvas
+
+## Version 3.0.1
+- Weather effects updates now occur only on relevant scenes
+
 ## Version 2.0.3
 - Added `@st-event[uuid]` text enricher
 

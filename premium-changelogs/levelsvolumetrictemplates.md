@@ -1,8 +1,5 @@
-## Version 4.0.7
-- Added defaults to placed region's elevation when system doesn't provide them
-
-## Version 4.0.6
-- Fixed template placement throwing an error
+## Version 4.0.8
+- Fixed issues with placeRegion calls missing arguments crashing the module
 
 ## Version 4.0.5
 - Reworked Template/Region placement
