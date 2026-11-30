@@ -1,3 +1,6 @@
+## Version 5.0.0
+- Dynamic Soundscapes - Remastered
+
 ## Version 4.0.0
 - Updated to V14
 
