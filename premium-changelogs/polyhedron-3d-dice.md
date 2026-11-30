@@ -1,3 +1,6 @@
+## Version 0.2.2
+- Fixed Crit/Fumble effects not being saved in Dice Lab
+
 ## Version 0.2.1
 - Fixed missing menu in AppV1 actor sheets
 
