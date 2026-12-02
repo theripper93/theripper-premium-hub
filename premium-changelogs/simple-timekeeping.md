@@ -1,3 +1,12 @@
+## Version 3.1.0
+- Added option to show seconds on the bar
+- Added option to set custom date format
+- Added option to only show players a reduced bar (no buttons), or nothing
+- Added option to show more vague info to players, like "Warm" instead of "25°C"
+- Added "Repeat every N days" event option
+- Added option to scale night darkness on moon phase
+- Added Sunset/Dawn lighting buttons to core Lighting Scene Control tools
+
 ## Version 3.0.3
 - Fixed issue with Calendar Editor dusk/dawn values and certain default calendars
 
