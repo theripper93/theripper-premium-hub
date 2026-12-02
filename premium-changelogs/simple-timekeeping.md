@@ -1,3 +1,6 @@
+## Version 3.0.3
+- Fixed issue with Calendar Editor dusk/dawn values and certain default calendars
+
 ## Version 3.0.0
 - New Feature: Calendar View. With events, moons, and more!
 - New Feature: Calendar Edit. Edit your custom calendar in a window instead of scribbling JSONs
