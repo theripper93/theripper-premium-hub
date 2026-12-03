@@ -1,3 +1,7 @@
+## Version 6.1.2
+- Audio preview is now a choice: off, on hover, or a play/stop button on each sound
+- Added Audio Preview Max Duration to stop previews after a set number of seconds
+
 ## Version 6.1.1
 - updated to use lbwrapper if present for window resizing
 
