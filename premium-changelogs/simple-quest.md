@@ -1,3 +1,12 @@
+## Version 5.5.0
+- New page: SQ Container
+- New feature: Quest Tracker
+- New feature: in-page text edit
+- Map page updates: ability to create a legend, z-index for markers, markers now follow journal page permission if one is linked
+- Sound updates: per-page type sound customization
+- Added setting: no strikethrough on completed objectives
+- Added shortcut: edit current page
+
 ## Version 5.4.8
 - Forced header sizes in SQ Investigation, so zoom still works for systems that overrides them
 
