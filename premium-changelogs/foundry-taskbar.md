@@ -1,3 +1,6 @@
+## Version 6.0.3
+- Fixed Reduce Sidebar not working correctly
+
 ## Version 6.0.2
 - Fixed error with apps that edit/hide window header
 
