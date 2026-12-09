@@ -1,3 +1,6 @@
+## Version 4.0.0
+- Hexplorer 4.0: Remastered
+
 ## Version 3.0.5
 - Fixed some region behaviors triggering multiple times
 
