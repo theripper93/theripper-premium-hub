@@ -1,3 +1,6 @@
+## Version 4.0.1
+- Added `Auto-Accept Journeys` scene setting
+
 ## Version 4.0.0
 - Hexplorer 4.0: Remastered
 
