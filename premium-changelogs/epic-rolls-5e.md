@@ -1,3 +1,6 @@
+## Version 7.0.3
+- Fixed duplicated icon in enrichers
+
 ## Version 7.0.1
 - Added features abstractions registration
 
