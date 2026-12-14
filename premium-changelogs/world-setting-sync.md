@@ -1,3 +1,6 @@
+## Version 4.0.1
+- Misc window style fixes
+
 ## Version 3.0.0
 - Updated to V14
 
