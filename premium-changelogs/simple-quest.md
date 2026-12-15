@@ -1,3 +1,9 @@
+## Version 5.6.0
+- New Feature: Special Trade Tab
+- Trade 1 on 1 with anyone
+- Put your loot on the Table to share with your party
+- Distribute any Item to any Actor you want
+
 ## Version 5.5.0
 - New page: SQ Container
 - New feature: Quest Tracker
