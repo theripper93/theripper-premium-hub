@@ -1,3 +1,6 @@
+## Version 5.6.2
+- Added support for using SQ Container pages in Mastercrafted
+
 ## Version 5.6.0
 - New Feature: Special Trade Tab
 - Trade 1 on 1 with anyone
