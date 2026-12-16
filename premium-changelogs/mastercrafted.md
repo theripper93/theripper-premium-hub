@@ -1,3 +1,6 @@
+## Version 7.0.5
+- Added support for using Simple Quest Container pages as Inventory Actor
+
 ## Version 7.0.4
 - Added features abstractions registration
 
