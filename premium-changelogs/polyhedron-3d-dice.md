@@ -1,3 +1,6 @@
+## Version 0.5.1
+- Fixed interaction with MidiQOL
+
 ## Version 0.2.2
 - Fixed Crit/Fumble effects not being saved in Dice Lab
 
