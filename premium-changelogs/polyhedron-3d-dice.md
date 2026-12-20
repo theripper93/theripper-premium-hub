@@ -1,3 +1,7 @@
+## Version 1.0.1
+- Added missing dice to Test Throw
+- Fixed dice faces order
+
 ## Version 1.0.0
 - Release 1.0.0
 
