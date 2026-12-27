@@ -1,3 +1,6 @@
+## Version 6.0.3
+- Added `Keep Linked Tiles Together` to Gathering Nodes
+
 ## Version 6.0.2
 - Added features abstractions registration
 
