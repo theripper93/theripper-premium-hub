@@ -1,3 +1,6 @@
+## Version 7.0.6
+- Fixed Mastercrafted only counting the first stack of a given item as ingredient
+
 ## Version 7.0.5
 - Added support for using Simple Quest Container pages as Inventory Actor
 
