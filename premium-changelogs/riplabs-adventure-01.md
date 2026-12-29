@@ -1,3 +1,6 @@
+## Version 3.0.1
+- Removed leftover token
+
 ## Version 3.0.0
 - Updated for V14
 
