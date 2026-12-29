@@ -1,3 +1,6 @@
+## Version 1.0.2
+- Added Legacy Dice, available in World Dice config
+
 ## Version 1.0.1
 - Added missing dice to Test Throw
 - Fixed dice faces order
