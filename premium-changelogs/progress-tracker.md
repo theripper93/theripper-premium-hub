@@ -1,3 +1,6 @@
+## Version 4.0.0
+- Progress Tracker Remastered
+
 ## Version 3.0.0
 - Updated to V14
 
