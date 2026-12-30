@@ -1,3 +1,6 @@
+## Version 1.0.3
+- Added `Follow Action Across Levels` setting
+
 ## Version 1.0.2
 - Fixed Open Stage Master button being available to players
 
